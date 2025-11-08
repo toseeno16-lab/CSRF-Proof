@@ -1,6 +1,6 @@
 <?php
 
-$baseurl = "http://localhost/solutions/csrf-proof"; // update value with the project hosted base url
+$baseurl = "http://localhost/csrf-proof"; // update value with the project hosted base url
 // Connect to database: update database connection string accordingly
 $conn = new mysqli("localhost:3306", "root", "", "user_trans");
 

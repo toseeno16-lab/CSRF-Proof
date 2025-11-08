@@ -11,10 +11,10 @@ if (!$conn) {
 // Transfer logic
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // CSRF Token Counter Measure: Uncomment the if condition below to secure CSRF vulnerability
-    if (!isset($_POST['csrf_token']) || $_POST['csrf_token'] !== $_SESSION['csrf_token']) {
-        die('CSRF token mismatch');
-        return;
-    }
+    // if (!isset($_POST['csrf_token']) || $_POST['csrf_token'] !== $_SESSION['csrf_token']) {
+    //     die('CSRF token mismatch');
+    //     return;
+    // }
 
     // Obtain form request parameters    
     $amount = $_POST["amount"];
